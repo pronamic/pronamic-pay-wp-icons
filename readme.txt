@@ -4,7 +4,7 @@ Tags: icons, payment methods, ideal, wero, pronamic pay
 Requires at least: 7.1
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,12 +38,19 @@ All payment method names and marks are trademarks of their respective owners.
 
 == Changelog ==
 
+= 1.1.0 =
+* The minimum PHP version is now 8.3.
+* Development files are no longer included in Composer installs of this plugin.
+
 = 1.0.0 =
 * Initial release.
 * Pronamic Pay icon collection with 18 payment method icons for the WordPress 7.1 Icon API.
 * Payment method icons block pattern.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Requires PHP 8.3 or higher.
 
 = 1.0.0 =
 Initial release.
